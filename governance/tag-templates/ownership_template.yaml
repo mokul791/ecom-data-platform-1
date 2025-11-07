@@ -1,0 +1,6 @@
+template_id: ownership_template
+fields:
+  domain:
+    type: STRING
+  steward:
+    type: STRING

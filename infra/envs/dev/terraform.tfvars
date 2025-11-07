@@ -1,0 +1,6 @@
+project_id  = "your-gcp-project-dev"
+region      = "us-central1"
+bq_location = "US"
+env         = "dev"
+system_name = "ecom"
+vpc_cidr    = "10.20.0.0/20"

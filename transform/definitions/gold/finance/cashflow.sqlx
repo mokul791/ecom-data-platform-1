@@ -1,0 +1,2 @@
+config { type: "view", schema: "gold" }
+select 0 as cash_in, 0 as cash_out, 0 as net_cash

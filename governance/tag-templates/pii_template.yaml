@@ -1,0 +1,7 @@
+template_id: pii_template
+fields:
+  pii_level:
+    type: ENUM
+    allowed_values: ["NONE", "LOW", "MEDIUM", "HIGH"]
+  owner_email:
+    type: STRING

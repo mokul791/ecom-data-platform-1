@@ -1,0 +1,2 @@
+config { type: "table", schema: "silver" }
+select "TODO" as placeholder

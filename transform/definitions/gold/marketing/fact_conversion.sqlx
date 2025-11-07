@@ -1,0 +1,4 @@
+config { type: "table", schema: "gold", partitions: ["event_date"] }
+select date '2025-01-01' as event_date, "session" as session_id, null as user_pseudo_id,
+       "direct" as channel, "google" as source, "cpc" as medium,
+       0 as orders, 0 as revenue, 0 as aov, 0 as conversions

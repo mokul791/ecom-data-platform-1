@@ -1,0 +1,6 @@
+taxonomy: data_sensitivity
+policy_tags:
+  - name: confidential
+  - name: restricted
+  - name: internal
+  - name: public

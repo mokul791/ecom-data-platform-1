@@ -1,0 +1,2 @@
+config { type: "table", schema: "gold" }
+select "SKU-001" as product_id, 0 as reorder_qty, date '2025-01-01' as asof_date

@@ -1,0 +1,8 @@
+name: gold_sales_rules
+resource: projects/$PROJECT_ID/datasets/gold/tables/fact_sales_summary
+rules:
+  - name: revenue_not_null
+    dimension: COMPLETENESS
+    column: revenue
+    eval: "revenue IS NOT NULL"
+    threshold: 1.0

@@ -1,0 +1,2 @@
+config { type: "view", schema: "gold" }
+select 0 as revenue, 0 as cogs, 0 as gross_margin

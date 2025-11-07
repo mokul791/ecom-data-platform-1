@@ -1,0 +1,4 @@
+steps:
+- name: 'hashicorp/terraform:1.6.6'
+  entrypoint: 'sh'
+  args: ['-lc', 'cd infra/envs/dev && terraform init && terraform apply -auto-approve']

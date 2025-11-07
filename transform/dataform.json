@@ -1,0 +1,6 @@
+{
+  "warehouse": "bigquery",
+  "defaultSchema": "silver",
+  "assertionSchema": "tests",
+  "defaultDatabase": "YOUR_PROJECT_ID"
+}
